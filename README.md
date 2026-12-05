@@ -8,7 +8,7 @@
 2. **信息缺口分级处理**：紧急单边风控先给保底止损动作与分叉话术；灰区博弈最多一次追问 2～3 个关键变量再定档。
 3. **强制四维局势判定**：筹码天平 × 博弈次数与连带关系 × 对方痛点与考核 × 本次唯一主目标（要资源 / 低耗和平 / 立边界止损）。
 4. **忍 · 推 · 刚决策矩阵与双风格话术**：每套推荐方案同时提供 **【务实克制·真诚不油腻版】** 与 **【略带老练·圆滑留余地版】**，严守不油腻、贴合年轻身份与可核对边界。
-5. **五步鉴伪洗矿入库**：过滤假大空鸡汤与场域不兼容内容，沉淀多平台（YouTube / B站 / 小红书 / X）与原声转写精选条目（全库已内置 24 条洗矿实战条目）。
+5. **五步鉴伪洗矿入库**：过滤假大空鸡汤与场域不兼容内容，沉淀多平台（YouTube / B站 / 小红书 / X）与原声转写精选条目（全库已内置 34 条洗矿实战条目，其中送礼与饭桌模块 10 条）。
 
 ## 目录结构
 
@@ -23,6 +23,7 @@
 | [references/05-urban-friends.md](./references/05-urban-friends.md) | 城市平级社交：聚会 AA、借钱借物、求助互惠与关系边界 |
 | [references/06-transactional-dealing.md](./references/06-transactional-dealing.md) | 弱关系与交易型办事：租房退押金、维修、窗口办事与维权证据链 |
 | [references/07-ingestion-and-filter-rules.md](./references/07-ingestion-and-filter-rules.md) | 外部资料五步鉴伪过滤器、洗矿入库格式与规则冲突处理 |
+| [references/08-gifting-and-dining.md](./references/08-gifting-and-dining.md) | 送礼与收礼、请客流程、饭桌应对、买单挡酒与合规边界 |
 | [references/99-personal-casebook.md](./references/99-personal-casebook.md) | 个人真实复盘案例库与复盘记录模板 |
 
 ## 启用方式
