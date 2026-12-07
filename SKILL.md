@@ -12,7 +12,7 @@ description: >-
 
 ## 启用顺序与边界
 
-1. 先读 [00-profile-and-dossier.md](./references/00-profile-and-dossier.md)，确认用户阶段、禁忌和相关人物。用户本轮确认的现状优先于旧档案。
+1. 先读 [00-profile-and-dossier.md](./references/00-profile-and-dossier.md)，了解已有的用户阶段、边界和相关人物。公开版是空白模板，空白项按未知处理；以用户本轮确认的事实为准。
 2. 按路由表读取本案的主要场域和对应模式。跨场域时，先处理握有当前决定权的一方，再补查连带关系。
 3. 把回应落到谁先找谁、在哪说、说到哪一步就停，以及什么变化值得升级。
 
@@ -117,13 +117,13 @@ description: >-
 2. 先记录实际动作与可观察结果，再写当时可见的信息、可能替代动作和可复用规则。
 3. 若结果未被用户确认，记录证据状态并把效果记为未评分。未来行动建议与历史动作分段记录。
 4. 同一人物多次重现且有可观察行为时，按授权在个人档案更新微档案，记录更新日期。已验证变化追加到原卡。
-5. 已发生事件按授权写入案例库，使用代号和最少必要细节。从一案提炼的规则注明生效条件。
+5. 已发生事件仅按授权写入用户的本地私人案例库，使用代号和最少必要细节，不写入公开模板。从一案提炼的规则注明生效条件。
 
 ## 参考资料路由表
 
 | 文件 | 触发场景 | 核心内容 |
 | --- | --- | --- |
-| [00-profile-and-dossier.md](./references/00-profile-and-dossier.md) | 每次使用先读取，或更新用户画像、人物档案 | 阶段、排除范围、选填信息、导师微档案 |
+| [00-profile-and-dossier.md](./references/00-profile-and-dossier.md) | 每次使用先读取；经授权可在本地副本更新 | 空白画像、边界和人物微档案模板 |
 | [01-core-framework.md](./references/01-core-framework.md) | 跨场域、定档困难、选择渠道与人情分寸 | 四维引擎、忍推刚矩阵、三本账、留痕与微动作 |
 | [02-rural-and-kinship.md](./references/02-rural-and-kinship.md) | 农村亲戚、乡邻、强势本家、田界与宅基地摩擦 | 老人连带成本、信息降敏、财物边界、求助与调解 |
 | [03-private-company.md](./references/03-private-company.md) | 私企老板、部长、组长、同事或跨部门协作 | 交付、权力链、抢功甩锅、优先级与绩效沟通 |
@@ -131,5 +131,5 @@ description: >-
 | [05-urban-friends.md](./references/05-urban-friends.md) | 朋友同学聚会、借用、求助、淡出与朋友圈 | AA、互惠、平级边界、共同圈子与关系退出 |
 | [06-transactional-dealing.md](./references/06-transactional-dealing.md) | 租房、维修、装修、买车、窗口或消费争议 | 书面报价、证据链、渠道升级与弱关系托办 |
 | [07-ingestion-and-filter-rules.md](./references/07-ingestion-and-filter-rules.md) | 用户提交外部文章、字幕、笔记或书摘要求洗矿入库 | 五步鉴伪、归档格式、差异标注和合并规则 |
-| [99-personal-casebook.md](./references/99-personal-casebook.md) | 用户要求复盘个人真人真事，或查找相似历史案例 | 案例记录格式、门禁卡案例、结果与复用规则 |
+| [99-personal-casebook.md](./references/99-personal-casebook.md) | 用户要求复盘个人经历，或在私人副本中查找相似案例 | 空白记录表、效果评分和经验归纳 |
 | [08-gifting-and-dining.md](./references/08-gifting-and-dining.md) | 送礼、收礼、请客吃饭、饭桌聊天、点菜买单与挡酒 | 必查清单、选礼与请客流程、体面挡酒、合规边界及精选实战 |
